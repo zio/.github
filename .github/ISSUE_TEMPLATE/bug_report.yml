@@ -9,21 +9,44 @@ body:
         **Security problems must not be reported here.** Follow the repository's `SECURITY.md` and report them privately.
         Do not paste secrets, tokens, private data or internal host names.
   - type: textarea
+    id: description
+    attributes:
+      label: Description
+      value: |
+        ## Expected behaviour
+
+        ## Observed behaviour
+        <!-- The shortest output or stack trace that shows the problem. -->
+
+        ## Additional context
+        <!-- Related issues, workarounds you tried. -->
+    validations:
+      required: true
+  - type: input
+    id: library-version
+    attributes:
+      label: Library and version
+      description: Exact artifact and version, for example `dev.zio::zio:2.1.9`.
+  - type: input
+    id: scala-version
+    attributes:
+      label: Scala version
+      placeholder: "3.3.4"
+  - type: input
+    id: jdk-version
+    attributes:
+      label: JDK version
+      placeholder: "21"
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options: [JVM, Scala.js, Scala Native]
+  - type: textarea
     id: reproducer
     attributes:
       label: Minimal reproducer
       description: |
-        A single file that runs with `scala-cli run Repro.scala`. Remove everything not needed to see the problem.
-        Put the library, Scala version, JDK and platform in `//> using` directives at the top, for example:
-        `//> using scala 3.3.4`, `//> using dep dev.zio::zio:2.1.9`, `//> using jvm 21`, `//> using platform jvm` (or `js`, `native`).
-        If you cannot reduce the problem to one file, still give those directives and describe the steps below the code as comments.
+        Optional, but the fastest way to get a fix. A single file that runs with `scala-cli run Repro.scala`; remove everything not needed to see the problem.
+        Pin the versions with `//> using` directives, for example `//> using scala 3.3.4`, `//> using dep dev.zio::zio:2.1.9`, `//> using jvm 21`.
       render: scala
-    validations:
-      required: true
-  - type: textarea
-    id: description
-    attributes:
-      label: What happened
-      description: What you expected, what happened instead, and the shortest output or stack trace that shows it. Add related issues or workarounds you tried if any.
-    validations:
-      required: true
