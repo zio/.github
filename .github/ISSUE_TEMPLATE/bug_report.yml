@@ -1,0 +1,65 @@
+name: Bug report
+description: Report behaviour that differs from the documentation, or a crash or wrong result
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please search open and closed issues first.
+        **Security problems must not be reported here.** Follow the repository's `SECURITY.md` and report them privately.
+        Do not paste secrets, tokens, private data or internal host names.
+  - type: input
+    id: library-version
+    attributes:
+      label: Library and version
+      description: Exact artifact and version, for example `dev.zio::zio:2.1.9`.
+    validations:
+      required: true
+  - type: input
+    id: scala-version
+    attributes:
+      label: Scala version
+      placeholder: "3.3.4"
+    validations:
+      required: true
+  - type: input
+    id: jdk-version
+    attributes:
+      label: JDK version
+      placeholder: "21"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options: [JVM, Scala.js, Scala Native]
+    validations:
+      required: true
+  - type: textarea
+    id: reproducer
+    attributes:
+      label: Minimal reproducer
+      description: A single file that runs with `scala-cli run Repro.scala`, with `//> using` lines pinning the versions above. Remove everything not needed to see the problem.
+      render: scala
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+      description: One sentence.
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed behaviour
+      description: One sentence, plus the shortest output or stack trace that shows it.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Optional. Related issues, workarounds you tried.
