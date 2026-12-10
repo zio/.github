@@ -31,7 +31,7 @@ Replace `<...>` before posting. Each reply ends with a way forward, so a real ne
 
 > We asked about <point> on <date> and haven't had an answer we can use, so we're closing this PR for now.
 >
-> Our [AI rules](https://zio.dev/contributor-guidelines/#using-ai-tools) ask the author to explain each change and answer review questions themselves.
+> Our [AI rules](https://zio.dev/contributor-guidelines/#using-ai-tools) ask the author to explain each change and follow up on the review.
 > If you'd like to pick it up again, reopen it or comment here with your answer. We're happy to help if something in the codebase is unclear.
 
 ## 5. Many PRs from one account at once
