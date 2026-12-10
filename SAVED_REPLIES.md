@@ -24,7 +24,7 @@ Replace `<...>` before posting. Each reply ends with a way forward, so a real ne
 
 ## 3. No AI line in the description (ask; do not close)
 
-> Thanks! Could you add one line to the PR description saying whether an AI tool helped, and with what?
+> Thanks! Could you say in the PR description whether you used an AI tool?
 > Saying it did is fine and won't count against the PR. See the [AI rules](https://zio.dev/contributor-guidelines/#using-ai-tools).
 
 ## 4. Author can't explain the change or doesn't answer review
