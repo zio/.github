@@ -22,9 +22,9 @@ Replace `<...>` before posting. Each reply ends with a way forward, so a real ne
 > AI tools are welcome here, but our [AI rules](https://zio.dev/contributor-guidelines/#using-ai-tools) ask that you own every line you submit.
 > You're welcome to open a new PR once that's done.
 
-## 3. Missing AI-use line (ask; do not close)
+## 3. No AI line in the description (ask; do not close)
 
-> Thanks! Could you fill in the "AI use" line of the PR template? One line is enough: whether an AI tool helped, and with what.
+> Thanks! Could you add one line to the PR description saying whether an AI tool helped, and with what?
 > Saying it did is fine and won't count against the PR. See the [AI rules](https://zio.dev/contributor-guidelines/#using-ai-tools).
 
 ## 4. Author can't explain the change or doesn't answer review
