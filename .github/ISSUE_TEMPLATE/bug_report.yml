@@ -50,3 +50,17 @@ body:
         Optional, but the fastest way to get a fix. A single file that runs with `scala-cli run Repro.scala`; remove everything not needed to see the problem.
         Pin the versions with `//> using` directives, for example `//> using scala 3.3.4`, `//> using dep dev.zio::zio:2.1.9`, `//> using jvm 21`.
       render: scala
+  - type: dropdown
+    id: ai-use
+    attributes:
+      label: AI use
+      description: |
+        AI help is fine; saying so is not a mark against you. If a tool helped, check every claim yourself: versions, stack traces and API names.
+        See [Using AI Tools](https://zio.dev/contributor-guidelines/#using-ai-tools).
+      options:
+        - "No AI tool helped write this report"
+        - "An AI tool helped, and I checked every claim myself"
+        - "An AI tool only translated my own words"
+    validations:
+      required: true
+# Written by an LLM

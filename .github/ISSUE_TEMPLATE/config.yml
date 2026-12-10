@@ -1,0 +1,9 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions and help
+    url: https://discord.gg/2ccFBr4
+    about: Ask usage questions in the ZIO Discord. You usually get an answer faster there.
+  - name: Using AI tools
+    url: https://zio.dev/contributor-guidelines/#using-ai-tools
+    about: AI tools are welcome. Please say when one helped, and check what it wrote.
+# Written by an LLM
