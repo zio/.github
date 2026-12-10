@@ -19,7 +19,7 @@ Replace `<...>` before posting. Each reply ends with a way forward, so a real ne
 
 > Thanks for the PR. We're closing it because it doesn't look ready for review yet: <one concrete reason, e.g. "it doesn't compile on Scala 3", "it changes 14 unrelated files", "`ZIO.foo` doesn't exist">.
 >
-> AI tools are welcome here, but our [AI rules](https://zio.dev/contributor-guidelines/#using-ai-tools) ask that a person reads every line, compiles it and runs the tests before asking for review.
+> AI tools are welcome here, but our [AI rules](https://zio.dev/contributor-guidelines/#using-ai-tools) ask that you own every line you submit.
 > You're welcome to open a new PR once that's done.
 
 ## 3. Missing AI-use line (ask; do not close)
@@ -36,7 +36,7 @@ Replace `<...>` before posting. Each reply ends with a way forward, so a real ne
 
 ## 5. Many PRs from one account at once
 
-> Thanks for your interest in ZIO. You opened <N> PRs in <time>. We can't see that each one was reviewed and tested by you, which our [AI rules](https://zio.dev/contributor-guidelines/#using-ai-tools) ask for, so we're closing them.
+> Thanks for your interest in ZIO. You opened <N> PRs in <time>. We can't see that you own each one, as our [AI rules](https://zio.dev/contributor-guidelines/#using-ai-tools) ask, so we're closing them.
 >
 > Please pick the one you care about most, check every line, run the tests, and reopen that one. Once it's merged, you're welcome to open the next.
 
